@@ -1,0 +1,20 @@
+{
+  "name": "jwt",
+  "package": "pyjwt",
+  "version": "1.0.0",
+  "title": "مكتبة jwt — رموز JWT للغة APL",
+  "description": "رموز JWT. كلمات عربية للغة APL تلف حزمة jwt.",
+  "entry": "jwt_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyjwt"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jwt"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jwt"
+}
